@@ -1,2 +1,4 @@
 ignoredBuiltDependencies:
   - protobufjs
+overrides:
+  'monaco-editor>dompurify': ^3.4.18
