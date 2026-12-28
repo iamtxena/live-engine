@@ -15,11 +15,11 @@
     "cli": "tsx src/cli/index.ts"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^3.0.40",
-    "@ai-sdk/google": "^3.0.23",
-    "@ai-sdk/openai": "^3.0.26",
-    "@ai-sdk/xai": "^3.0.50",
-    "@clerk/nextjs": "^6.37.3",
+    "@ai-sdk/anthropic": "^3.0.150",
+    "@ai-sdk/google": "^3.0.156",
+    "@ai-sdk/openai": "^3.0.151",
+    "@ai-sdk/xai": "^3.0.156",
+    "@clerk/nextjs": "^6.39.3",
     "@monaco-editor/react": "^4.7.0",
     "@radix-ui/react-label": "^2.1.8",
     "@radix-ui/react-select": "^2.2.6",
@@ -28,24 +28,24 @@
     "@supabase/supabase-js": "^2.95.3",
     "@tanstack/react-query": "^5.90.20",
     "@upstash/redis": "^1.36.2",
-    "ai": "^6.0.78",
+    "ai": "^6.0.354",
     "ccxt": "^4.5.36",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "commander": "^14.0.3",
     "dotenv": "^17.2.4",
-    "langsmith": "^0.5.2",
+    "langsmith": "^0.5.26",
     "lightweight-charts": "^5.1.0",
     "lucide-react": "^0.563.0",
-    "next": "^16.1.6",
-    "protobufjs": "^8.0.0",
+    "next": "^16.4.5",
+    "protobufjs": "^8.8.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "tailwind-merge": "^3.4.0",
-    "typescript": "^5.9.3",
     "tsx": "^4.21.0",
-    "ws": "^8.19.0",
-    "zod": "^4.3.6",
+    "typescript": "^5.9.3",
+    "ws": "^8.23.0",
+    "zod": "^4.6.6",
     "zustand": "^5.0.11"
   },
   "devDependencies": {
@@ -57,7 +57,12 @@
     "@types/react-dom": "^19.2.3",
     "@types/ws": "^8.18.1",
     "autoprefixer": "^10.4.24",
-    "postcss": "^8.5.6",
+    "postcss": "^8.5.23",
     "tailwindcss": "^4.1.18"
+  },
+  "pnpm": {
+    "overrides": {
+      "monaco-editor>dompurify": "^3.4.18"
+    }
   }
 }
